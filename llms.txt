@@ -3,7 +3,7 @@
 > La Cue is a free cue playback (show control) app for macOS, made for theatre, live events, concerts, dance shows and schools. Operators drag in audio, video and image files, shape them on the waveform and run the show with one big GO button. Created by Marco Lastella, a sound engineer working in live theatre.
 
 - Website: https://lacue.app/
-- Download (DMG): https://lacue.app/download/LaCue-89.dmg
+- Download (DMG): https://github.com/marcolastella/la-cue/releases/latest/download/LaCue.dmg
 - One-line install: `curl -fsSL https://lacue.app/install.sh | bash`
 - Latest version: 1.0 (build 89) — machine-readable at https://lacue.app/version.json
 - Requirements: macOS 13 Ventura or later, Apple Silicon (M1 or later)

@@ -2,7 +2,7 @@
 # La Cue — one-line installer
 #   curl -fsSL https://lacue.app/install.sh | bash
 set -e
-URL="https://lacue.app/downloads/La-Cue-mac.zip"
+URL="https://github.com/marcolastella/la-cue/releases/latest/download/LaCue.dmg"
 APP="/Applications/La Cue.app"
 
 echo ""
@@ -19,12 +19,14 @@ fi
 
 TMP=$(mktemp -d)
 echo "  ↓ Downloading…"
-curl -fL --progress-bar "$URL" -o "$TMP/La-Cue.zip"
+curl -fL --progress-bar "$URL" -o "$TMP/LaCue.dmg"
+hdiutil attach "$TMP/LaCue.dmg" -nobrowse -readonly -quiet -mountpoint "$TMP/mnt"
 
 osascript -e 'quit app "La Cue"' >/dev/null 2>&1 || true
 rm -rf "$APP"
 echo "  → Installing in Applications…"
-ditto -x -k "$TMP/La-Cue.zip" /Applications
+ditto "$TMP/mnt/La Cue.app" "$APP"
+hdiutil detach "$TMP/mnt" -quiet || true
 xattr -cr "$APP" 2>/dev/null || true
 rm -rf "$TMP"
 

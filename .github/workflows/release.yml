@@ -22,15 +22,17 @@ jobs:
           jq -r .notes version.json > notes.txt
           printf '\n\nRequires macOS 13 Ventura or later · Apple Silicon.\nWebsite: https://lacue.app\nSHA-256: %s\n' "$(jq -r .sha256 version.json)" >> notes.txt
           ls "download/LaCue-$BUILD.dmg"
+      - name: Fixed-name copy (lacue.app download button → releases/latest/download/LaCue.dmg)
+        run: cp "download/LaCue-${{ steps.v.outputs.build }}.dmg" LaCue.dmg
       - name: Create release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="build-${{ steps.v.outputs.build }}"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "download/LaCue-${{ steps.v.outputs.build }}.dmg" --clobber
+            gh release upload "$TAG" "download/LaCue-${{ steps.v.outputs.build }}.dmg" LaCue.dmg --clobber
           else
-            gh release create "$TAG" "download/LaCue-${{ steps.v.outputs.build }}.dmg" \
+            gh release create "$TAG" "download/LaCue-${{ steps.v.outputs.build }}.dmg" LaCue.dmg \
               --title "La Cue ${{ steps.v.outputs.version }} (build ${{ steps.v.outputs.build }})" \
               --notes-file notes.txt --latest
           fi
