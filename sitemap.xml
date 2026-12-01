@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://lacue.app/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://lacue.app/assets/og-image.jpg</image:loc><image:title>La Cue — free cue playback for Mac</image:title></image:image>
+    <image:image><image:loc>https://lacue.app/assets/shots/01-cuelist.webp</image:loc><image:title>La Cue main window: cue list, standby, waveform and GO</image:title></image:image>
+  </url>
+  <url><loc>https://lacue.app/llms.txt</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+</urlset>

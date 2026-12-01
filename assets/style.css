@@ -635,3 +635,14 @@ main,footer{position:relative;z-index:1}
   .card{height:min(470px,64vh)}
 }
 @keyframes packetv{from{top:0}to{top:calc(100% - 8px)}}
+
+/* SEO / FAQ */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.faq{position:relative;padding:18vh 0 8vh}
+.faq-list{margin-top:6vh;display:flex;flex-direction:column;border-top:1px solid var(--line);max-width:900px}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:var(--grot);font-weight:700;font-size:clamp(18px,1.8vw,22px)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--cyan);font-size:26px;line-height:1;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--grey);font-size:17px;margin-top:12px;max-width:760px}

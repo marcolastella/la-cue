@@ -1,0 +1,61 @@
+# La Cue
+
+> La Cue is a free cue playback (show control) app for macOS, made for theatre, live events, concerts, dance shows and schools. Operators drag in audio, video and image files, shape them on the waveform and run the show with one big GO button. Created by Marco Lastella, a sound engineer working in live theatre.
+
+- Website: https://lacue.app/
+- Download (DMG): https://lacue.app/download/LaCue-89.dmg
+- One-line install: `curl -fsSL https://lacue.app/install.sh | bash`
+- Latest version: 1.0 (build 89) — machine-readable at https://lacue.app/version.json
+- Requirements: macOS 13 Ventura or later, Apple Silicon (M1 or later)
+- Price: free (no subscription, no account)
+- Contact: info@lacue.app
+- Source of the website: https://github.com/marcolastella/la-cue
+
+## Features
+- Audio, video and image cues
+- One big GO button and keyboard control (Space, P, F, S, Esc)
+- Automatic normalization to -0.1 dBFS
+- Waveform editing: trim, auto-trim silence, fades, named markers
+- BPM detection, beat grid and Snap to BPM
+- Gapless loops
+- Fades and crossfades with curves, pre-wait, auto-continue, auto-follow
+- Control cues (fade, stop, pause another cue)
+- Mixer with per-cue faders and stereo master meter
+- Audio routing to multiple outputs, Dante Virtual Soundcard
+- MIDI Learn
+- La Cue Remote for iPad, iPhone and Android via QR code, no password
+- Viewer, Operator, Full and Stage remote roles
+- Multi-Mac workstations with media sync and Make Main
+- Media library
+- Automatic updates
+
+## FAQ
+### What is La Cue?
+La Cue is a free cue playback (show control) app for Mac. You drag in audio, video and image files, shape them on the waveform with trims, fades and markers, and run the show with one big GO button. It is made for theatre, live events, concerts, dance shows and schools.
+
+### Is La Cue really free?
+Yes. La Cue is completely free: no subscription, no account, no feature limits. It was created by Marco Lastella, a sound engineer who has worked backstage, as a thank-you to everyone behind the scenes.
+
+### Which Macs does La Cue run on?
+La Cue runs on Macs with Apple Silicon (M1 or later) and macOS 13 Ventura or later.
+
+### Is La Cue an alternative to QLab?
+La Cue does the same core job — playing sound, video and image cues for a live show — with a focus on simplicity for the operator. It includes audio, video and image cues, fades and crossfades with curves, pre-wait, auto-continue and auto-follow, loops, control cues, a mixer, MIDI Learn and remote control, and it is free.
+
+### Can I control La Cue from an iPad or iPhone?
+Yes. La Cue Remote turns any iPad, iPhone, Android phone or laptop browser on the same network into a remote: scan the QR code shown on the Mac and the device is paired — no app to install and no password. Each device can be a Viewer, an Operator (GO, Pause, Fade, Stop, Stop All), Full (also edits cues) or Stage (a big backstage display of the playing and next cue).
+
+### Does La Cue work with Dante and audio interfaces?
+Yes. La Cue can play through any audio output on the Mac, including Dante Virtual Soundcard, USB and Thunderbolt interfaces, with multiple outputs and stereo or mono routing.
+
+### Can I use a MIDI controller with La Cue?
+Yes. With MIDI Learn you click a control in La Cue and press a key, pad or fader on your controller: GO, Pause, Fade, Stop, Stop All, standby next and previous, the mixer, single cues and their faders.
+
+### Can two Macs run the same show?
+Yes. A second Mac running La Cue finds the show on the network and connects in Full, View, List or Stage mode. Media is synced automatically, and Make Main hands the whole show over to another Mac.
+
+### How do I install La Cue?
+Download the DMG from lacue.app, open it and drag La Cue into Applications. You can also paste one line in Terminal: curl -fsSL https://lacue.app/install.sh | bash. La Cue checks lacue.app for new builds and can update itself.
+
+### How do I contact the developer?
+Write to info@lacue.app or use the contact form on lacue.app for feedback, questions, bug reports and ideas.
