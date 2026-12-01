@@ -49,7 +49,7 @@
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "Show control / cue playback",
   "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)",
-  "softwareVersion": "1.0 (build 89)",
+  "softwareVersion": "1.0 (build 90)",
   "fileSize": "6.5 MB",
   "downloadUrl": "https://github.com/marcolastella/la-cue/releases/latest/download/LaCue.dmg",
   "installUrl": "https://lacue.app/#download",
@@ -183,6 +183,14 @@
     "acceptedAnswer": {
      "@type": "Answer",
      "text": "Download the DMG from lacue.app, open it and drag La Cue into Applications. You can also paste one line in Terminal: curl -fsSL https://lacue.app/install.sh | bash. La Cue checks lacue.app for new builds and can update itself."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does La Cue collect any data?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No personal data. Once a day, on the start screen and never during a show, La Cue can send an anonymous count (build number and macOS version with a random install ID) so we know how many copies are in use. No names, files or show data are sent, and you can turn it off in La Cue › Share Anonymous Usage Count."
     }
    },
    {
@@ -670,7 +678,7 @@
       </a>
       <a class="btn-ghost" href="https://github.com/marcolastella/la-cue">View on GitHub</a>
     </div>
-    <p class="req mono reveal d3">Version 1.0 (build 89) · macOS 13 Ventura or later · Apple Silicon · 6.8 MB</p>
+    <p class="req mono reveal d3">Version 1.0 (build 90) · macOS 13 Ventura or later · Apple Silicon · 6.5 MB</p>
     <div class="oneline reveal d3">
       <p class="ol-cap mono">Or install with one line — paste it in Terminal:</p>
       <div class="ol-box"><code id="olCmd">curl -fsSL https://lacue.app/install.sh | bash</code><button type="button" id="olCopy" data-goatcounter-click="copy-installer" data-goatcounter-title="Copy one-line installer">Copy</button></div>
@@ -695,6 +703,7 @@
       <details class="reveal"><summary>Can I use a MIDI controller with La Cue?</summary><p>Yes. With MIDI Learn you click a control in La Cue and press a key, pad or fader on your controller: GO, Pause, Fade, Stop, Stop All, standby next and previous, the mixer, single cues and their faders.</p></details>
       <details class="reveal"><summary>Can two Macs run the same show?</summary><p>Yes. A second Mac running La Cue finds the show on the network and connects in Full, View, List or Stage mode. Media is synced automatically, and Make Main hands the whole show over to another Mac.</p></details>
       <details class="reveal"><summary>How do I install La Cue?</summary><p>Download the DMG from lacue.app, open it and drag La Cue into Applications. You can also paste one line in Terminal: curl -fsSL https://lacue.app/install.sh | bash. La Cue checks lacue.app for new builds and can update itself.</p></details>
+      <details class="reveal"><summary>Does La Cue collect any data?</summary><p>No personal data. Once a day, on the start screen and never during a show, La Cue can send an anonymous count (build number and macOS version with a random install ID) so we know how many copies are in use. No names, files or show data are sent, and you can turn it off in La Cue › Share Anonymous Usage Count.</p></details>
       <details class="reveal"><summary>How do I contact the developer?</summary><p>Write to info@lacue.app or use the contact form on lacue.app for feedback, questions, bug reports and ideas.</p></details>
     </div>
   </div>

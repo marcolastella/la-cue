@@ -1,9 +1,10 @@
 {
-  "build": 89,
+  "build": 90,
   "version": "1.0",
-  "url": "https://lacue.app/download/LaCue-89.dmg",
-  "sha256": "0770a95e631c7b906572433052091d78f3ebd928af50e8e861c36d0cc34a108d",
-  "size": 6845134,
-  "notes": "Automatic updates: La Cue now checks lacue.app for new builds, downloads them in the background (paused during the show) and installs them when you quit. You can also use La Cue › Check for Updates…",
-  "minimumSystem": "13.0"
+  "url": "https://lacue.app/download/LaCue-90.dmg",
+  "sha256": "d269246a7bdfb6666f19050ea53fdaf7d22fd0f2e48a09d94da20bfd2fd855fb",
+  "size": 6848364,
+  "notes": "Build 90: La Cue can now send an anonymous \"this install is alive\" count once a day (no names, no files, no show data). You can turn it off in La Cue › Share Anonymous Usage Count. Plus fixes and improvements.",
+  "minimumSystem": "13.0",
+  "ping": "https://lacueapp.goatcounter.com/count?p=/app/build-{build}&t=macOS%20{macos}&rnd={day}"
 }

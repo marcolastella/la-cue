@@ -5,7 +5,7 @@
 - Website: https://lacue.app/
 - Download (DMG): https://github.com/marcolastella/la-cue/releases/latest/download/LaCue.dmg
 - One-line install: `curl -fsSL https://lacue.app/install.sh | bash`
-- Latest version: 1.0 (build 89) — machine-readable at https://lacue.app/version.json
+- Latest version: 1.0 (build 90) — machine-readable at https://lacue.app/version.json
 - Requirements: macOS 13 Ventura or later, Apple Silicon (M1 or later)
 - Price: free (no subscription, no account)
 - Contact: info@lacue.app
@@ -56,6 +56,9 @@ Yes. A second Mac running La Cue finds the show on the network and connects in F
 
 ### How do I install La Cue?
 Download the DMG from lacue.app, open it and drag La Cue into Applications. You can also paste one line in Terminal: curl -fsSL https://lacue.app/install.sh | bash. La Cue checks lacue.app for new builds and can update itself.
+
+### Does La Cue collect any data?
+No personal data. Once a day, on the start screen and never during a show, La Cue can send an anonymous count (build number and macOS version with a random install ID) so we know how many copies are in use. No names, files or show data are sent, and you can turn it off in La Cue › Share Anonymous Usage Count.
 
 ### How do I contact the developer?
 Write to info@lacue.app or use the contact form on lacue.app for feedback, questions, bug reports and ideas.
