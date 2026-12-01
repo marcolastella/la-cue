@@ -1,0 +1,34 @@
+<!doctype html><html><head><style>
+@font-face{font-family:BM;src:url(BodoniModa-Italic.ttf);font-style:italic;font-weight:400 900}
+@font-face{font-family:SG;src:url(SpaceGrotesk.ttf);font-weight:300 700}
+@font-face{font-family:JB;src:url(JetBrainsMono.ttf);font-weight:100 800}
+html,body{margin:0;width:660px;height:400px;overflow:hidden;background:#08090B}
+.s{position:relative;width:660px;height:400px;transform-origin:0 0;transform:scale(var(--k,1))}
+.glow{position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 110%,rgba(62,230,255,.22),transparent 70%),radial-gradient(40% 40% at 50% 54%,rgba(62,230,255,.07),transparent 70%)}
+.beam{position:absolute;left:50%;top:-40px;width:520px;height:420px;transform:translateX(-50%);background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,rgba(255,255,255,.035) 175deg,rgba(255,255,255,.05) 180deg,rgba(255,255,255,.035) 185deg,transparent 200deg)}
+.dust{position:absolute;width:2px;height:2px;border-radius:50%;background:rgba(95,231,255,.5)}
+.wm{position:absolute;left:0;right:0;top:30px;text-align:center;line-height:1;white-space:nowrap}
+.la{font-family:BM;font-style:italic;font-weight:700;font-size:40px;color:#F4F6FA}
+.cue{font-family:SG;font-weight:700;font-size:35px;letter-spacing:-1.2px;color:#5FE7FF;margin-left:5px;text-shadow:0 0 18px rgba(95,231,255,.45)}
+.tag{position:absolute;left:0;right:0;top:80px;text-align:center;font-family:SG;font-weight:500;font-size:10px;letter-spacing:4px;color:#8D909C}
+.track{position:absolute;left:250px;width:160px;top:213px;height:4px;border-radius:2px;background:rgba(255,255,255,.14)}
+.tick{position:absolute;top:207px;width:2px;height:16px;border-radius:1px;background:rgba(255,255,255,.35)}
+.fill{position:absolute;left:250px;width:104px;top:213px;height:4px;border-radius:2px;background:linear-gradient(90deg,rgba(62,230,255,.35),#5FE7FF)}
+.head{position:absolute;left:347px;top:208px;width:14px;height:14px;border-radius:50%;background:#5FE7FF;box-shadow:0 0 14px #5FE7FF,0 0 28px rgba(95,231,255,.6)}
+.head::after{content:"";position:absolute;left:4px;top:4px;width:6px;height:6px;border-radius:50%;background:#fff}
+.arrow{position:absolute;left:404px;top:206px;width:0;height:0;border-left:12px solid rgba(255,255,255,.55);border-top:9px solid transparent;border-bottom:9px solid transparent}
+.chip{position:absolute;top:283px;height:22px;border-radius:11px;background:#6E7380}
+.c1{left:110px;width:110px}.c2{left:440px;width:110px}
+.hint{position:absolute;left:0;right:0;top:330px;text-align:center;font-family:SG;font-weight:500;font-size:15px;color:#C9CCD4}
+.hint b{color:#5FE7FF;font-weight:700}
+.foot{position:absolute;left:0;right:0;top:364px;text-align:center;font-family:JB;font-size:9px;letter-spacing:3px;color:#5E6270}
+</style></head><body><div class="s">
+<div class="glow"></div><div class="beam"></div>
+<div class="dust" style="left:60px;top:120px"></div><div class="dust" style="left:600px;top:90px;opacity:.6"></div><div class="dust" style="left:540px;top:330px;opacity:.4"></div><div class="dust" style="left:95px;top:350px;opacity:.5"></div><div class="dust" style="left:300px;top:140px;opacity:.3"></div>
+<div class="wm"><span class="la">La</span><span class="cue">Cue</span></div>
+<div class="tag">READY TO CUE</div>
+<div class="track"></div><div class="tick" style="left:372px"></div><div class="tick" style="left:386px"></div><div class="fill"></div><div class="head"></div><div class="arrow"></div>
+<div class="chip c1"></div><div class="chip c2"></div>
+<div class="hint">Drag <b>La Cue</b> into Applications</div>
+<div class="foot">LACUE.APP · CREATED BY MARCO LASTELLA</div>
+</div></body></html>
