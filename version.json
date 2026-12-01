@@ -1,0 +1,9 @@
+{
+  "build": 89,
+  "version": "1.0",
+  "url": "https://lacue.app/download/LaCue-89.dmg",
+  "sha256": "72021f7cc0205eee74a1c831d82beb26999a48457401813a7f68a53ceaa38a1d",
+  "size": 21268480,
+  "notes": "Automatic updates: La Cue now checks lacue.app for new builds, downloads them in the background (paused during the show) and installs them when you quit. You can also use La Cue › Check for Updates…",
+  "minimumSystem": "13.0"
+}
