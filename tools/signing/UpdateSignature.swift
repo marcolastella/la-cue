@@ -11,7 +11,7 @@ import CryptoKit
 
 enum UpdateSignature {
     /// Public key, base64 (32 bytes) — output of `swift lacue_sign.swift keygen`
-    static let publicKeyBase64 = "PASTE_PUBLIC_KEY_HERE"
+    static let publicKeyBase64 = "GdZrH1pUEZ6eptP1cg3sehlHOfqtdQMThGZpKwDfOoU="
 
     static func message(build: Int, sha256: String) -> Data {
         Data("LaCue|\(build)|\(sha256.lowercased())".utf8)

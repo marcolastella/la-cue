@@ -40,7 +40,7 @@ if PUBKEY_FILE.exists():
         key = Ed25519PublicKey.from_public_bytes(base64.b64decode(PUBKEY_FILE.read_text().strip()))
         sig = v.get("signature")
         if not sig:
-            problems.append("version.json has no signature (signed La Cue builds will ignore this update)")
+            lines.append("--  version.json has no signature yet (fine until the first signed build; signed La Cue builds ignore unsigned updates)")
         else:
             key.verify(base64.b64decode(sig), f"LaCue|{build}|{want}".encode())
             lines.append("OK  signature valid")
