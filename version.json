@@ -1,10 +1,11 @@
 {
-  "build": 90,
+  "build": 91,
   "version": "1.0",
-  "url": "https://lacue.app/download/LaCue-90.dmg",
-  "sha256": "d269246a7bdfb6666f19050ea53fdaf7d22fd0f2e48a09d94da20bfd2fd855fb",
-  "size": 6848364,
-  "notes": "Build 90: La Cue can now send an anonymous \"this install is alive\" count once a day (no names, no files, no show data). You can turn it off in La Cue › Share Anonymous Usage Count. Plus fixes and improvements.",
+  "url": "https://lacue.app/download/LaCue-91.dmg",
+  "sha256": "b65f2ea3fad1d8c9b1c4081aeb4f190209e713657bd3ebc9e1be45256ef2f8a7",
+  "size": 6849919,
+  "notes": "Build 91: signed updates. From now on La Cue installs an update only if it carries Marco's digital signature, so nobody else can push a fake build. Plus fixes and improvements.",
   "minimumSystem": "13.0",
-  "ping": "https://lacueapp.goatcounter.com/count?p=/app/build-{build}&t=macOS%20{macos}&rnd={day}"
+  "ping": "https://lacueapp.goatcounter.com/count?p=/app/build-{build}&t=macOS%20{macos}&rnd={day}",
+  "signature": "lptLeRy/D10FMF5VSAyOKyrdDnX/Ypi4J04X4sxVQm72JIy+JdouwsqWNagcatkWoqQ4kQ+aWhtZbJQwtVSeCg=="
 }
