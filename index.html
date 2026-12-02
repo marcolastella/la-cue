@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lacueapp.goatcounter.com; connect-src 'self' https://formsubmit.co https://lacueapp.goatcounter.com; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>La Cue — Free Cue Playback Software for Mac | Theatre, Live Events & Schools</title>
 <meta name="description" content="La Cue is a free show playback app for macOS. Run audio, video and image cues with fades, crossfades, loops and one big GO button — plus an iPhone/iPad remote via QR code, MIDI and multi-Mac control. A simple QLab alternative for theatre, live events and schools.">
 <meta name="author" content="Marco Lastella">
@@ -205,9 +207,7 @@
  }
 ]
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -751,6 +751,6 @@
 </footer>
 
 <script src="assets/main.js"></script>
-<script data-goatcounter="https://lacueapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://lacueapp.goatcounter.com/count" async src="/assets/js/count.js"></script>
 </body>
 </html>
