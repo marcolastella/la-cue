@@ -1,11 +1,11 @@
 {
-  "build": 91,
+  "build": 95,
   "version": "1.0",
-  "url": "https://lacue.app/download/LaCue-91.dmg",
-  "sha256": "b65f2ea3fad1d8c9b1c4081aeb4f190209e713657bd3ebc9e1be45256ef2f8a7",
-  "size": 6849919,
-  "notes": "Build 91: signed updates. From now on La Cue installs an update only if it carries Marco's digital signature, so nobody else can push a fake build. Plus fixes and improvements.",
+  "url": "https://lacue.app/download/LaCue-95.dmg",
+  "sha256": "ef8185398e22f6f6762e9e72ce6d5a4ddde634f03e9b0df3b948bc63ee360cac",
+  "size": 7071164,
+  "notes": "Build 95: fixes and improvements.",
   "minimumSystem": "13.0",
   "ping": "https://lacueapp.goatcounter.com/count?p=/app/build-{build}&t=macOS%20{macos}&rnd={day}",
-  "signature": "lptLeRy/D10FMF5VSAyOKyrdDnX/Ypi4J04X4sxVQm72JIy+JdouwsqWNagcatkWoqQ4kQ+aWhtZbJQwtVSeCg=="
+  "signature": "luLoyGfxt5VorDLVi+l5+QhvWk7x8WghraZlIBwn139RK0SnMz8NlXUxTW4/gFvSPTps10svBtVrMa/CLZX3Aw=="
 }

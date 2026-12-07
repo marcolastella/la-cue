@@ -5,7 +5,7 @@
 - Website: https://lacue.app/
 - Download (DMG): https://github.com/marcolastella/la-cue/releases/latest/download/LaCue.dmg
 - One-line install: `curl -fsSL https://lacue.app/install.sh | bash`
-- Latest version: 1.0 (build 91) — machine-readable at https://lacue.app/version.json
+- Latest version: 1.0 (build 95) — machine-readable at https://lacue.app/version.json
 - Requirements: macOS 13 Ventura or later, Apple Silicon (M1 or later)
 - Price: free (no subscription, no account)
 - Contact: info@lacue.app
