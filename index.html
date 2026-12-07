@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lacueapp.goatcounter.com; connect-src 'self' https://formsubmit.co https://lacueapp.goatcounter.com; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>La Cue — Free Cue Playback Software for Mac | Theatre, Live Events & Schools</title>
-<meta name="description" content="La Cue is a free show playback app for macOS. Run audio, video and image cues with fades, crossfades, loops and one big GO button — plus an iPhone/iPad remote via QR code, MIDI and multi-Mac control. A simple QLab alternative for theatre, live events and schools.">
+<title>La Cue — Free Show Control for Mac: Sound, Video &amp; Projection Mapping</title>
+<meta name="description" content="La Cue is a free show playback app for macOS: audio, video, titles and live cues with one big GO. Video mapping with edge blending, HAP, NDI and Syphon, MTC/LTC timecode, OSC, MIDI and an iPhone/iPad remote. A simple QLab alternative for theatre, live events and schools.">
 <meta name="author" content="Marco Lastella">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="application-name" content="La Cue">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="La Cue">
 <meta property="og:url" content="https://lacue.app/">
 <meta property="og:title" content="La Cue — Free Cue Playback Software for Mac">
-<meta property="og:description" content="Run audio, video and image cues with one big GO button. Fades, crossfades, loops, MIDI, an iPad/iPhone remote via QR — and it’s free. For theatre, live events and schools.">
+<meta property="og:description" content="Audio, video, titles and live cues with one big GO. Video mapping, HAP, NDI, Syphon, timecode, OSC, MIDI and an iPad/iPhone remote — and it’s free. For theatre, live events and schools.">
 <meta property="og:image" content="https://lacue.app/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="La Cue — Free Cue Playback Software for Mac">
-<meta name="twitter:description" content="One big GO. Fades, loops, MIDI, an iPad/iPhone remote via QR — free, for theatre, live events and schools.">
+<meta name="twitter:description" content="One big GO for sound, video and titles. Video mapping, HAP, NDI, timecode, OSC and an iPad/iPhone remote — free, for theatre, live events and schools.">
 <meta name="twitter:image" content="https://lacue.app/assets/og-image.jpg">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -44,12 +44,12 @@
    "LaCue",
    "La Cue for Mac"
   ],
-  "description": "La Cue is a free show playback app for macOS. Run audio, video and image cues with fades, crossfades, loops and one big GO button — plus an iPhone/iPad remote via QR code, MIDI and multi-Mac control. A simple QLab alternative for theatre, live events and schools.",
+  "description": "La Cue is a free show playback app for macOS: audio, video, titles and live cues with one big GO. Video mapping with edge blending, HAP, NDI and Syphon, MTC/LTC timecode, OSC, MIDI and an iPhone/iPad remote. A simple QLab alternative for theatre, live events and schools.",
   "url": "https://lacue.app/",
   "image": "https://lacue.app/assets/og-image.jpg",
   "screenshot": "https://lacue.app/assets/shots/01-cuelist.webp",
   "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Show control / cue playback",
+  "applicationSubCategory": "Show control / cue playback / media server",
   "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)",
   "softwareVersion": "1.0 (build 95)",
   "fileSize": "6.7 MB",
@@ -63,22 +63,33 @@
    "availability": "https://schema.org/InStock"
   },
   "featureList": [
-   "Audio, video and image cues",
+   "Audio, video, image, title and live cues",
    "One big GO button and keyboard control (Space, P, F, S, Esc)",
    "Automatic normalization to -0.1 dBFS",
    "Waveform editing: trim, auto-trim silence, fades, named markers",
    "BPM detection, beat grid and Snap to BPM",
-   "Gapless loops",
+   "Gapless loops, switchable live",
    "Fades and crossfades with curves, pre-wait, auto-continue, auto-follow",
-   "Control cues (fade, stop, pause another cue)",
+   "Control cues: fade, stop, pause, resume, start, End Loop, standby, fade all, stop all, wait, memo",
+   "Group cues with multitrack timeline, playlist and shuffle modes",
+   "Cue lists and carts",
    "Mixer with per-cue faders and stereo master meter",
-   "Audio routing to multiple outputs, Dante Virtual Soundcard",
+   "Multichannel audio routing, output EQ, safety limiter, test tone, backup audio card, Dante Virtual Soundcard",
+   "Video engine on Metal: surfaces and outputs, corner pin, mesh warp, edge blending, masks, test patterns",
+   "HAP, Hap Alpha, Hap Q, Hap Q Alpha and Hap R playback on the GPU",
+   "Live sources: cameras, capture cards, NDI and Syphon in and out",
+   "Picture delay compensation per screen with sync test",
+   "Professional titler: any Mac font, gradients, outlines, glow, plates, cinematic in/out animations, credits roll, crawl, typewriter",
+   "Ken Burns on images, video blackout, Test on Projector",
+   "MTC and LTC timecode in and out",
+   "OSC in and out (Bitfocus Companion, Stream Deck, lighting desks, mixers)",
    "MIDI Learn",
-   "La Cue Remote for iPad, iPhone and Android via QR code, no password",
-   "Viewer, Operator, Full and Stage remote roles",
-   "Multi-Mac workstations with media sync and Make Main",
+   "La Cue Remote for iPad, iPhone and Android via QR code: Viewer, Operator, Full, Stage and Lights roles",
+   "Multi-Mac workstations with media sync, video in step and Make Main",
+   "Show Check, Show Mode lock, crash recovery, audio card loss recovery, preload of the standby cue",
+   "Rehearsal mode with notes and learned timings, show log, placeholders, versions, show package (.zip), printed cue sheet (PDF)",
    "Media library",
-   "Automatic updates"
+   "Signed automatic updates"
   ],
   "author": {
    "@id": "https://lacue.app/#marco"
@@ -87,7 +98,7 @@
    "@id": "https://lacue.app/#marco"
   },
   "inLanguage": "en",
-  "keywords": "cue playback, show control, theatre sound, QLab alternative, Mac, live events, sound cues, video cues, playback software, free"
+  "keywords": "cue playback, show control, theatre sound, QLab alternative, video mapping, projection mapping, edge blending, HAP, NDI, Syphon, timecode, OSC, Mac, live events, free"
  },
  {
   "@context": "https://schema.org",
@@ -105,7 +116,7 @@
   "@id": "https://lacue.app/#website",
   "url": "https://lacue.app/",
   "name": "La Cue",
-  "description": "La Cue is a free show playback app for macOS. Run audio, video and image cues with fades, crossfades, loops and one big GO button — plus an iPhone/iPad remote via QR code, MIDI and multi-Mac control. A simple QLab alternative for theatre, live events and schools.",
+  "description": "La Cue is a free show playback app for macOS: audio, video, titles and live cues with one big GO. Video mapping with edge blending, HAP, NDI and Syphon, MTC/LTC timecode, OSC, MIDI and an iPhone/iPad remote. A simple QLab alternative for theatre, live events and schools.",
   "inLanguage": "en",
   "publisher": {
    "@id": "https://lacue.app/#marco"
@@ -120,7 +131,7 @@
     "name": "What is La Cue?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "La Cue is a free cue playback (show control) app for Mac. You drag in audio, video and image files, shape them on the waveform with trims, fades and markers, and run the show with one big GO button. It is made for theatre, live events, concerts, dance shows and schools."
+     "text": "La Cue is a free show control app for Mac. You drag in audio, video and image files, add titles and live sources, shape them on the waveform with trims, fades and markers, and run the show with one big GO button. It is made for theatre, live events, concerts, dance shows and schools."
     }
    },
    {
@@ -144,7 +155,7 @@
     "name": "Is La Cue an alternative to QLab?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "La Cue does the same core job — playing sound, video and image cues for a live show — with a focus on simplicity for the operator. It includes audio, video and image cues, fades and crossfades with curves, pre-wait, auto-continue and auto-follow, loops, control cues, a mixer, MIDI Learn and remote control, and it is free."
+     "text": "La Cue does the same core job — playing sound, video, image and title cues for a live show — with a focus on simplicity for the operator. It includes fades and crossfades with curves, pre-wait, auto-continue and auto-follow, loops, group cues with a multitrack timeline, control cues, a mixer, multichannel routing, video mapping with edge blending, HAP, NDI and Syphon, MTC/LTC timecode, OSC, MIDI Learn and a remote for phones and tablets. And it is free."
     }
    },
    {
@@ -177,6 +188,46 @@
     "acceptedAnswer": {
      "@type": "Answer",
      "text": "Yes. A second Mac running La Cue finds the show on the network and connects in Full, View, List or Stage mode. Media is synced automatically, and Make Main hands the whole show over to another Mac."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can La Cue do video mapping and projection?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Visual cues are laid on surfaces (canvases) and shown on any number of outputs — projectors or screens. Each output has corner pin, mesh warp, edge blending, masks, test patterns and brightness, all edited by dragging on a live preview. La Cue also compensates the picture delay of TVs and projectors so video stays in sync with the sound."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does La Cue support HAP, NDI and Syphon?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Hap, Hap Alpha, Hap Q, Hap Q Alpha and Hap R are decoded on the GPU. NDI and Syphon sources (and cameras or capture cards) can be used as live cues, and any surface can be sent out as NDI or Syphon. NDI needs the free NDI runtime (NDI Tools) installed on the Mac."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can La Cue make titles?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. The built-in titler uses any font on your Mac with gradients, outlines, shadows, glow and plates, cinematic in and out animations (fades, slides, trailer look, typewriter) and motion while on screen (slow push, credits roll, crawl). A big editor lets you drag the title on the stage and set IN, HOLD and OUT on its own timeline."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can La Cue send or follow timecode?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. A cue can send MTC or LTC to lighting or video systems, and La Cue can follow incoming MTC or LTC to fire cues at a set time."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can I control La Cue with Bitfocus Companion, a Stream Deck or a lighting desk?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes, over OSC. Commands such as /lacue/go, /lacue/stop, /lacue/fade, /lacue/cue/12A/go or /lacue/blackout control the show, and La Cue sends its state back so buttons can show it. MIDI Learn works too."
     }
    },
    {
@@ -219,8 +270,8 @@
   <a href="#top" class="wordmark small"><span class="w-la">La</span><span class="w-cue">Cue</span></a>
   <div class="nav-links">
     <a href="#show">The show</a>
-    <a href="#waveform">Waveform</a>
-    <a href="#mixer">Mixer</a>
+    <a href="#video">Video</a>
+    <a href="#titles">Titles</a>
     <a href="#remote">Remote</a>
     <a href="#features">Features</a>
     <a href="#faq">FAQ</a>
@@ -291,12 +342,12 @@
       <div class="callout c1" style="--x:28%;--y:7.5%" data-at=".40"><i></i><span>Standby: always shows what’s next</span></div>
       <div class="callout c2 right" style="--x:93%;--y:7.5%" data-at=".48"><i></i><span>Time of day, for the stage manager</span></div>
       <div class="callout c3" style="--x:50%;--y:22.5%" data-at=".56"><i></i><span>Crossfade between cues, with its curve</span></div>
-      <div class="callout c4 right" style="--x:66%;--y:44.5%" data-at=".64"><i></i><span><em class="new">New</em> Control cues: fade any cue, by target and time</span></div>
+      <div class="callout c4 right" style="--x:66%;--y:44.5%" data-at=".64"><i></i><span>Control cues: fade any cue, by target and time</span></div>
       <div class="callout c5" style="--x:52%;--y:80%" data-at=".72"><i></i><span>The waveform of the selected cue</span></div>
       <div class="callout c6" style="--x:28%;--y:94%" data-at=".80"><i></i><span>One big GO</span></div>
     </div>
     <ul class="real-list mono" aria-hidden="true">
-      <li>Standby: always shows what’s next</li><li>Crossfades between cues</li><li><em class="new">New</em> Control cues</li><li>One big GO</li>
+      <li>Standby: always shows what’s next</li><li>Crossfades between cues</li><li>Control cues</li><li>One big GO</li>
     </ul>
   </div>
 </section>
@@ -345,8 +396,8 @@
           <li><b>Normalized to −0.1 dBFS.</b><span>Every file starts at the same peak level. Your originals are never touched.</span></li>
           <li><b>Silence, trimmed.</b><span>La Cue finds where the sound really starts and ends. Trims are non-destructive.</span></li>
           <li><b>Fades you can see.</b><span>Drag the handles, pick the curve. Edit-mode preview sounds exactly like the show.</span></li>
-          <li><b>Beat grid &amp; Snap to BPM. <em class="new">New</em></b><span>Tempo is detected on import. Grid from 1/1 to 1/64 — trims, fades and named markers lock to the beat — including a “Fade to next one” marker with its own countdown.</span></li>
-          <li><b>Seamless loops. <em class="new">New</em></b><span>∞ or ×N, gapless, with a micro-crossfade at the seam. Fade-out waits for the last pass.</span></li>
+          <li><b>Beat grid &amp; Snap to BPM.</b><span>Tempo is detected on import. Grid from 1/1 to 1/64 — trims, fades and named markers lock to the beat — including a “Fade to next one” marker with its own countdown.</span></li>
+          <li><b>Seamless loops.</b><span>∞ or ×N, gapless, with a micro-crossfade at the seam. Fade-out waits for the last pass.</span></li>
         </ol>
       </div>
       <div class="wave-stage">
@@ -363,7 +414,7 @@
   <div class="sticky">
     <div class="mix-grid">
       <div class="mix-copy">
-        <p class="eyebrow">Act III · The mix <em class="new">New</em></p>
+        <p class="eyebrow">Act III · The mix</p>
         <h2 class="bodoni big">Every cue has<br>its own fader.</h2>
         <ul class="bullets">
           <li class="reveal">Open the mixer and each fader sits <b>right next to its cue</b> — you always know what you’re touching.</li>
@@ -393,14 +444,14 @@
   <div class="sticky">
     <div class="rm-grid">
       <div class="rm-copy">
-        <p class="eyebrow">Act IV · The remote <em class="new">New</em></p>
+        <p class="eyebrow">Act IV · The remote</p>
         <h2 class="bodoni big">Any device.<br>No password.</h2>
         <ol class="steps" id="rmSteps">
           <li><b>Scan the QR code.</b><span>Press REMOTE on the Mac and point any camera at the code. That’s the whole setup.</span></li>
           <li><b>Paired. For good.</b><span>No password, no account, nothing to install. Add it to the Home Screen and it opens like an app — and reconnects on its own.</span></li>
           <li><b>Whatever you have.</b><span>iPad, iPhone, Android, the browser of any laptop. As many as you like, on the theatre’s network.</span></li>
           <li><b>Viewer.</b><span>The cue playing now, huge, with its countdown. What’s next. The whole list, scrolling by itself.</span></li>
-          <li><b>Stage.</b><span>For the wings: only what’s playing and what’s next — pre-waits, markers, pause — readable from across the stage.</span></li>
+          <li><b>Stage &amp; Lights.</b><span>Stage, for the wings: only what’s playing and what’s next, readable from across the stage. Lights, for the lighting desk: the waveform and markers of the cue, to hit the beat together.</span></li>
           <li><b>Operator &amp; Full.</b><span>Operator: GO, Pause, Fade, Stop and Stop All from anywhere in the building. Full: also add control cues and edit names, fades, loops and pre-waits — with undo. You decide who gets what.</span></li>
         </ol>
         <p class="rm-safe mono">QR code renews every 3 min · own key per device · viewers can’t send commands · local network only</p>
@@ -465,7 +516,7 @@
 <!-- ═════════ ACT V · TWO MACS ═════════ -->
 <section class="ws" id="workstations">
   <div class="wrap">
-    <p class="eyebrow reveal">Act V · Two Macs, one show <em class="new">New</em></p>
+    <p class="eyebrow reveal">Act V · Two Macs, one show</p>
     <h2 class="bodoni big split">The show follows you.</h2>
     <p class="lead reveal">Open La Cue on a second Mac and it finds the show on the network. One click on <b>Connect</b> — same cue list, same GO, every edit saved on the Main.</p>
 
@@ -512,13 +563,159 @@
   </div>
 </section>
 
-<!-- ═════════ ACT VI · THE BOOTH (horizontal) ═════════ -->
+<!-- ═════════ ACT VI · THE PICTURE ═════════ -->
+<section class="px" id="video">
+  <div class="wrap">
+    <p class="eyebrow reveal">Act VI · The picture <em class="new">New</em></p>
+    <h2 class="bodoni big split">Light on the stage.</h2>
+    <p class="lead reveal">Video, images and live cameras — on any screen, any wall, any set. La Cue now has a real media server inside, drawn on the GPU with Metal.</p>
+
+    <div class="px-stage reveal d2" aria-hidden="true">
+      <svg viewBox="0 0 1000 440" class="px-svg">
+        <defs>
+          <linearGradient id="pxBeamL" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#5FE7FF" stop-opacity=".0"/><stop offset="1" stop-color="#5FE7FF" stop-opacity=".16"/></linearGradient>
+          <linearGradient id="pxBlend" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5FE7FF" stop-opacity="0"/><stop offset=".5" stop-color="#C9FAFF" stop-opacity=".35"/><stop offset="1" stop-color="#5FE7FF" stop-opacity="0"/></linearGradient>
+          <linearGradient id="pxPic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14323A"/><stop offset=".55" stop-color="#0E1A2A"/><stop offset="1" stop-color="#1C1432"/></linearGradient>
+        </defs>
+        <!-- the set: a curved backdrop -->
+        <path d="M120 70 Q500 20 880 70 L880 300 Q500 260 120 300 Z" fill="url(#pxPic)" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
+        <!-- mesh warp grid -->
+        <g class="px-mesh">
+          <path d="M120 70 Q500 20 880 70"/><path d="M120 146 Q500 100 880 146"/><path d="M120 223 Q500 180 880 223"/><path d="M120 300 Q500 260 880 300"/>
+          <path d="M120 70 L120 300"/><path d="M247 52 L247 280"/><path d="M373 42 L373 270"/><path d="M500 38 L500 266"/><path d="M627 42 L627 270"/><path d="M753 52 L753 280"/><path d="M880 70 L880 300"/>
+        </g>
+        <!-- edge blend zone -->
+        <rect x="440" y="36" width="120" height="236" fill="url(#pxBlend)" class="px-blend"/>
+        <!-- moon on the picture -->
+        <circle cx="650" cy="120" r="34" fill="#E8FBFF" opacity=".85" class="px-moon"/>
+        <path d="M120 250 Q260 205 360 235 T600 220 T880 240 L880 300 Q500 260 120 300 Z" fill="#0A1218" opacity=".9"/>
+        <!-- projectors & beams -->
+        <path d="M300 420 L120 300 L560 268 Z" fill="url(#pxBeamL)" class="px-beam b1"/>
+        <path d="M700 420 L440 268 L880 300 Z" fill="url(#pxBeamL)" class="px-beam b2"/>
+        <rect x="270" y="404" width="60" height="26" rx="6" class="px-proj"/><circle cx="300" cy="417" r="7" class="px-lens"/>
+        <rect x="670" y="404" width="60" height="26" rx="6" class="px-proj"/><circle cx="700" cy="417" r="7" class="px-lens"/>
+        <!-- corner pin handles -->
+        <g class="px-pins"><circle cx="120" cy="70" r="8"/><circle cx="880" cy="70" r="8"/><circle cx="880" cy="300" r="8"/><circle cx="120" cy="300" r="8"/></g>
+        <text x="500" y="330" text-anchor="middle" class="px-cap">SURFACE · BACKDROP 3840×1080</text>
+        <text x="300" y="396" text-anchor="middle" class="px-cap c">OUTPUT 1</text>
+        <text x="700" y="396" text-anchor="middle" class="px-cap c">OUTPUT 2</text>
+        <text x="500" y="26" text-anchor="middle" class="px-cap a">EDGE BLEND</text>
+      </svg>
+    </div>
+
+    <div class="px-grid">
+      <div class="reveal"><h3>Surfaces &amp; outputs.</h3><p>Lay your pictures on a canvas, then show it on as many projectors and screens as you like — each one shows its part.</p></div>
+      <div class="reveal d2"><h3>Corner pin &amp; mesh warp.</h3><p>Drag the corners and the grid on a live preview until the picture sits on the set, a column or a curved wall.</p></div>
+      <div class="reveal d3"><h3>Edge blending &amp; masks.</h3><p>Two projectors, one seamless picture. Masks hide what shouldn’t be lit; test patterns and brightness help you line them up.</p></div>
+      <div class="reveal"><h3>HAP, on the GPU.</h3><p>Hap, Hap Alpha, Hap Q, Hap Q Alpha and Hap R play straight from the graphics card — huge files, very little CPU. Plus everything macOS plays.</p></div>
+      <div class="reveal d2"><h3>Live: camera, NDI, Syphon.</h3><p>Cameras and capture cards, NDI and Syphon sources as cues. And any surface can go out again as NDI or Syphon.</p></div>
+      <div class="reveal d3"><h3>Picture in sync with sound.</h3><p>TVs and projectors show the picture late. La Cue sends it ahead on that screen only, with a flash-and-click sync test to set it right.</p></div>
+    </div>
+    <p class="px-more mono reveal">Ken Burns on images · colours · Test on Projector without touching the show · video in step on a linked Mac</p>
+  </div>
+</section>
+
+<!-- ═════════ ACT VII · TITLES ═════════ -->
+<section class="tt" id="titles">
+  <div class="wrap">
+    <div class="tt-grid">
+      <div class="tt-copy">
+        <p class="eyebrow reveal">Act VII · The titles <em class="new">New</em></p>
+        <h2 class="bodoni big split">Words, in the light.</h2>
+        <p class="lead reveal">A professional titler, built in. Any font on your Mac, gradients, outlines, shadows, glow and plates — with cinematic animations in and out.</p>
+        <ul class="bullets">
+          <li class="reveal">In &amp; out: fades, slides, the soft <b>trailer</b> look, <b>typewriter</b>.</li>
+          <li class="reveal d2">While on screen: slow push, <b>credits roll</b>, news crawl.</li>
+          <li class="reveal d3">A big editor: drag the title on the stage, snap to the grid, set <b>IN · HOLD · OUT</b> on its own timeline, pick a look from the styles.</li>
+        </ul>
+      </div>
+      <div class="tt-stage reveal d2" aria-hidden="true">
+        <div class="tt-screen" id="ttScreen" data-anim="trailer">
+          <div class="tt-title t-trailer"><span class="tt-kicker">Act One</span><b>The Storm</b></div>
+          <div class="tt-title t-type"><b>Twelve years later…</b></div>
+          <div class="tt-title t-roll"><span>Director</span><b>Marta Rossi</b><span>Sound</span><b>Luca Bianchi</b><span>Lighting</span><b>Sara Conti</b><span>Stage manager</span><b>Tom Weber</b></div>
+          <div class="tt-guides"></div>
+        </div>
+        <div class="tt-tl mono"><span class="in">IN</span><span class="hold">HOLD</span><span class="out">OUT</span><i class="tt-head"></i></div>
+        <div class="tt-looks mono"><span data-a="trailer" class="on">TRAILER</span><span data-a="type">TYPEWRITER</span><span data-a="roll">CREDITS ROLL</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ ACT VIII · GROUPS ═════════ -->
+<section class="gp" id="groups">
+  <div class="wrap">
+    <p class="eyebrow reveal">Act VIII · Groups <em class="new">New</em></p>
+    <h2 class="bodoni big split">Many sounds. One GO.</h2>
+    <p class="lead reveal">Put cues in a group and build a soundscape on a multitrack timeline — or play them as a playlist, or shuffled. One GO starts it all.</p>
+    <div class="gp-win reveal d2" aria-hidden="true">
+      <div class="gp-bar mono"><span class="lights"><i></i><i></i><i></i></span><span>GROUP 7 · Storm</span><span class="gp-modes"><b>TOGETHER</b><em>PLAYLIST</em><em>SHUFFLE</em><em>∞ LOOP</em></span></div>
+      <div class="gp-ruler mono"><span>0:00</span><span>0:10</span><span>0:20</span><span>0:30</span><span>0:40</span><span>0:50</span></div>
+      <div class="gp-lanes">
+        <div class="gp-lane"><span class="gp-name">Rain</span><div class="gp-track"><div class="gp-clip c1" style="--l:2%;--w:78%"><i class="wf"></i><i class="fi"></i><i class="fo"></i></div></div></div>
+        <div class="gp-lane"><span class="gp-name">Wind</span><div class="gp-track"><div class="gp-clip c2" style="--l:12%;--w:40%"><i class="wf"></i><i class="fi"></i><i class="fo"></i></div><div class="gp-clip c2" style="--l:48%;--w:44%"><i class="wf"></i><i class="fi"></i><i class="fo"></i></div></div></div>
+        <div class="gp-lane"><span class="gp-name">Thunder</span><div class="gp-track"><div class="gp-clip c3" style="--l:30%;--w:12%"><i class="wf"></i></div><div class="gp-clip c3" style="--l:66%;--w:14%"><i class="wf"></i></div></div></div>
+        <div class="gp-lane"><span class="gp-name">Bells</span><div class="gp-track"><div class="gp-clip c4" style="--l:58%;--w:36%"><i class="wf"></i><i class="fi"></i><i class="fo"></i></div></div></div>
+        <i class="gp-head"></i>
+      </div>
+    </div>
+    <div class="ws-facts">
+      <div class="reveal"><h3>Drag, trim, fade.</h3><p>Move clips, pull their edges, drag the fade squares — the crossfades are drawn with their real curves. A magnet snaps to the playhead and the other clips.</p></div>
+      <div class="reveal d2"><h3>Zoom like an editor.</h3><p>Wheel or pinch to zoom where the mouse is, two fingers to move around. Hear it from anywhere on the preview; GO always starts from the top.</p></div>
+      <div class="reveal d3"><h3>Loop the whole group.</h3><p>A storm that lasts as long as the scene. Fade it out with one control cue when the actors are ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ ACT IX · CONNECTED ═════════ -->
+<section class="cn" id="control">
+  <div class="wrap">
+    <p class="eyebrow reveal">Act IX · The booth, connected <em class="new">New</em></p>
+    <h2 class="bodoni big split">Talks to everything.</h2>
+    <p class="lead reveal">The lighting desk, the Stream Deck, the mixer, the timecode, the other software in the rack. La Cue speaks their language.</p>
+    <div class="cn-grid">
+      <div class="cn-item reveal"><span class="cn-tag mono">OSC</span><h3>Companion &amp; Stream Deck.</h3><p>Control La Cue over OSC — GO, stop, pause, fade, next, previous, blackout, any cue by number, even notes — and get the show’s state back on your buttons.</p><code class="mono">/lacue/go · /lacue/cue/12A/go · /lacue/fade</code></div>
+      <div class="cn-item reveal d2"><span class="cn-tag mono">TIMECODE</span><h3>MTC &amp; LTC, in and out.</h3><p>Send timecode from a cue to lights or video. Or follow incoming timecode and fire cues at the exact frame.</p><code class="mono">01:02:14:08 · 25 fps</code></div>
+      <div class="cn-item reveal d3"><span class="cn-tag mono">MIDI</span><h3>MIDI Learn.</h3><p>Click a control, press a key, pad or fader. GO, Fade, Stop All, standby, the mixer and single cues — under your fingers.</p></div>
+      <div class="cn-item reveal"><span class="cn-tag mono">AUDIO</span><h3>Multichannel routing.</h3><p>Send the channels of a file to different outputs, on one or more cards. Each output has its EQ, a safety limiter, a test tone and a backup card.</p></div>
+      <div class="cn-item reveal d2"><span class="cn-tag mono">VIDEO</span><h3>NDI &amp; Syphon.</h3><p>Take pictures from other software and computers, and send yours to them — live.</p></div>
+      <div class="cn-item reveal d3"><span class="cn-tag mono">LIGHTS</span><h3>A view for the lighting desk.</h3><p>A new Remote role: the waveform and markers of the cue, so the lighting operator can hit the beat with you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ ACT X · SAFETY ═════════ -->
+<section class="sf" id="safety">
+  <div class="wrap">
+    <p class="eyebrow reveal">Act X · Opening night <em class="new">New</em></p>
+    <h2 class="bodoni big split">Nothing left to chance.</h2>
+    <p class="lead reveal">The show must go on. La Cue checks, locks, remembers and recovers — so you can keep your eyes on the stage.</p>
+    <div class="sf-check reveal d2" aria-hidden="true">
+      <div class="sf-head mono"><span class="sf-led"></span>SHOW CHECK<em>14 checks · 0 problems</em></div>
+      <ul class="mono">
+        <li>Media files<b>48 / 48</b></li><li>Audio outputs<b>OK</b></li><li>Screens &amp; projectors<b>OK</b></li><li>Live sources<b>OK</b></li><li>Control cues &amp; chains<b>OK</b></li><li>Timecode<b>OK</b></li><li>Power &amp; disk<b>OK</b></li>
+      </ul>
+      <div class="sf-lock mono"><span>🔒</span> SHOW MODE · locked</div>
+    </div>
+    <div class="sf-grid">
+      <div class="reveal"><h3>Show Check.</h3><p>One click checks everything that could go wrong: files, outputs, screens, live sources, control cues, chains, timecode, power and disk.</p></div>
+      <div class="reveal d2"><h3>Show Mode.</h3><p>Lock the show for the performance. Nobody edits a cue by mistake — GO keeps working.</p></div>
+      <div class="reveal d3"><h3>Crash recovery.</h3><p>If the Mac goes down, La Cue offers to resume where you were: the standby and what was playing, back in with a short fade.</p></div>
+      <div class="reveal"><h3>Audio card unplugged?</h3><p>A banner tells you at once. Plug it back and the cues carry on from where they were. Or set a backup card for each output.</p></div>
+      <div class="reveal d2"><h3>Ready before GO.</h3><p>The cue on standby is preloaded — files, codecs, routes — so GO is instant, every time.</p></div>
+      <div class="reveal d3"><h3>Signed updates.</h3><p>La Cue updates itself in the background, never during a show, and installs only builds that carry Marco’s digital signature.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ ACT XI · THE BOOTH (horizontal) ═════════ -->
 <section class="scene reel" data-scene="reel" id="features">
   <div class="sticky">
     <div class="reel-ghost bodoni" aria-hidden="true">Ready to Cue · Ready to Cue · Ready to Cue</div>
     <div class="reel-track" id="reelTrack">
       <div class="reel-intro">
-        <p class="eyebrow">Act VI · The booth</p>
+        <p class="eyebrow">Act XI · The booth</p>
         <h2 class="bodoni big">Everything<br>you need.</h2>
         <p class="lead">Nothing you don’t. Every control is where you expect it — in the dark, on opening night.</p>
         <span class="reel-arrow mono">keep scrolling →</span>
@@ -531,29 +728,29 @@
         <p>Audio, video and images straight into the list — even between two cues. Drag to reorder, drop to place.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">02</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">02</span>
         <svg class="glyph" viewBox="0 0 200 120"><rect x="16" y="14" width="168" height="20" rx="6" class="g-line"/><rect x="16" y="40" width="168" height="20" rx="6" class="g-line"/><rect x="16" y="66" width="168" height="20" rx="6" class="g-line"/><rect x="16" y="92" width="168" height="20" rx="6" class="g-line"/><text x="176" y="28" text-anchor="end" class="g-tag c">CUE 3</text><text x="176" y="54" text-anchor="end" class="g-tag">UNUSED</text><text x="176" y="80" text-anchor="end" class="g-tag c">2 CUES</text><text x="176" y="106" text-anchor="end" class="g-tag r">MISSING</text><text x="26" y="28" class="g-opt">Overture.wav</text><text x="26" y="54" class="g-opt">Wind.aif</text><text x="26" y="80" class="g-opt">Rain.wav</text><text x="26" y="106" class="g-opt">Bows.mp3</text></svg>
         <h3>La Cue Library.</h3>
         <p>Every file in the show at a glance — used, unused or missing. Search, sort, import, and drag straight into the list.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">03</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">03</span>
         <svg class="glyph" viewBox="0 0 200 120"><rect x="20" y="16" width="160" height="22" rx="6" class="g-line"/><rect x="20" y="44" width="160" height="22" rx="6" class="g-sel"/><rect x="20" y="72" width="160" height="22" rx="6" class="g-sel"/><rect x="20" y="100" width="160" height="22" rx="6" class="g-sel"/><text x="170" y="10" text-anchor="end" class="g-txt">3 SELECTED</text></svg>
         <h3>Select like the Finder.</h3>
         <p>Click, ⌘-click, ⇧-click, ⌘A. Change a fade, a curve or a level once — it applies to every selected cue. Copy and paste them all.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">04</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">04</span>
         <svg class="glyph" viewBox="0 0 200 120"><rect x="44" y="6" width="112" height="112" rx="12" class="g-pop"/><text x="58" y="30" class="g-opt">Nothing</text><text x="58" y="50" class="g-opt">Stop Prev</text><text x="58" y="70" class="g-opt">Stop All Prev</text><rect x="50" y="78" width="100" height="18" rx="5" class="g-hl"/><text x="58" y="91" class="g-opt on">Fade Prev · 2.0s</text><text x="58" y="110" class="g-opt">Fade All Prev</text></svg>
         <h3>What happens before.</h3>
         <p>Each cue decides what to do with the ones above it when it fires: stop, stop all, fade or fade all — with its own fade time.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">05</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">05</span>
         <svg class="glyph" viewBox="0 0 200 120"><rect x="10" y="40" width="56" height="40" rx="10" class="g-lime"/><text x="38" y="65" text-anchor="middle" class="g-limetxt">FADE</text><rect x="72" y="40" width="56" height="40" rx="10" class="g-lime"/><text x="100" y="65" text-anchor="middle" class="g-limetxt">TARGET 3</text><rect x="134" y="40" width="56" height="40" rx="10" class="g-lime"/><text x="162" y="65" text-anchor="middle" class="g-limetxt">7.4 s</text></svg>
         <h3>Control cues.</h3>
         <p>A cue that controls another: fade cue 3 to silence over 7.4 seconds, stop it, pause it. Fire it with GO like any other.</p>
@@ -573,11 +770,11 @@
         <p>Chain cues with waits and automatic starts. Auto-follow crossfades into the next one. Complex sequences, one GO.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">08</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">08</span>
         <svg class="glyph" viewBox="0 0 200 120"><g class="g-film"></g><path d="M14 98 Q 30 80 46 98 T 78 98 T 110 98 T 142 98 T 186 98" class="g-cyan"/></svg>
         <h3>Video, frame by frame.</h3>
-        <p>Video cues show a filmstrip above the audio waveform. Fades work on picture and sound; audio is normalized too.</p>
+        <p>Video cues show a filmstrip above the audio waveform. Fades work on picture and sound, and video fade cues animate the look too.</p>
       </article>
 
       <article class="card">
@@ -587,15 +784,15 @@
         <p>F fades everything with your global fade time. Stop All can fade too — press it twice and everything stops. Instantly.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">10</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">10</span>
         <svg class="glyph" viewBox="0 0 200 120"><circle cx="40" cy="60" r="16" class="g-cyan"/><path d="M56 60h28" class="g-line"/><rect x="88" y="20" width="96" height="22" rx="6" class="g-line"/><rect x="88" y="49" width="96" height="22" rx="6" class="g-hlbox"/><rect x="88" y="78" width="96" height="22" rx="6" class="g-line"/><text x="96" y="35" class="g-opt">System Default</text><text x="96" y="64" class="g-opt on">Dante Virtual…</text><text x="96" y="93" class="g-opt">USB Interface</text></svg>
         <h3>Audio routing.</h3>
-        <p>Add outputs, set each one stereo or mono, test and mute them. Send every cue where it belongs — Dante Virtual Soundcard included.</p>
+        <p>Stereo or mono outputs on any card — Dante Virtual Soundcard included — with EQ, a safety limiter, a test tone and a backup card. Multichannel files can send each channel to its own output.</p>
       </article>
 
-      <article class="card new-card">
-        <span class="num mono">11</span><em class="new">New</em>
+      <article class="card">
+        <span class="num mono">11</span>
         <svg class="glyph" viewBox="0 0 200 120"><rect x="20" y="20" width="160" height="80" rx="12" class="g-line"/><g class="g-pads"></g><rect x="128" y="34" width="10" height="52" rx="5" class="g-line"/><rect x="124" y="54" width="18" height="10" rx="3" class="g-fillc"/><rect x="152" y="34" width="10" height="52" rx="5" class="g-line"/><rect x="148" y="44" width="18" height="10" rx="3" class="g-fillc"/></svg>
         <h3>MIDI Learn.</h3>
         <p>Click a control, press a key, pad or fader on your controller. Done — GO, Fade, Stop All and the faders are now under your fingers.</p>
@@ -614,14 +811,70 @@
         <h3>One show, one folder.</h3>
         <p>The <span class="mono">.lacue</span> file and its Media folder travel together, with relative paths. Auto-saved. Double-click and you’re on.</p>
       </article>
+
+      <article class="card new-card">
+        <span class="num mono">14</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><rect x="14" y="14" width="52" height="16" rx="5" class="g-hlbox"/><rect x="72" y="14" width="52" height="16" rx="5" class="g-line"/><rect x="130" y="14" width="56" height="16" rx="5" class="g-line"/><text x="40" y="26" text-anchor="middle" class="g-opt on">MAIN</text><text x="98" y="26" text-anchor="middle" class="g-opt">PRE-SHOW</text><text x="158" y="26" text-anchor="middle" class="g-opt">CART</text><g class="g-pads"><rect x="20" y="44" width="48" height="30" rx="7"/><rect x="76" y="44" width="48" height="30" rx="7"/><rect x="132" y="44" width="48" height="30" rx="7"/><rect x="20" y="80" width="48" height="30" rx="7"/><rect x="76" y="80" width="48" height="30" rx="7"/><rect x="132" y="80" width="48" height="30" rx="7"/></g><rect x="76" y="44" width="48" height="30" rx="7" class="g-cyan"/></svg>
+        <h3>Cue lists &amp; carts.</h3>
+        <p>Several lists in one show, each with its own standby. Plus carts: a grid of buttons for the sounds you fire on the fly.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">15</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><circle cx="34" cy="34" r="8" fill="#FF6B6B"/><text x="50" y="38" class="g-txt">REHEARSAL · REC</text><rect x="20" y="54" width="160" height="22" rx="6" class="g-line"/><text x="28" y="69" class="g-opt">12  Rain — “late by a beat”</text><rect x="20" y="82" width="160" height="22" rx="6" class="g-line"/><text x="28" y="97" class="g-opt">14  Bells — “too loud”</text></svg>
+        <h3>Rehearsal mode &amp; notes.</h3>
+        <p>Take notes from the Mac or a phone — each one stamped with the time and the cue. La Cue learns your real timings and turns them into auto-continues. A report at the end.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">16</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><rect x="30" y="28" width="140" height="64" rx="12" class="g-line" stroke-dasharray="7 7"/><text x="100" y="56" text-anchor="middle" class="g-opt">Sound of the sea</text><text x="100" y="76" text-anchor="middle" class="g-txt">PLACEHOLDER · file to come</text></svg>
+        <h3>Placeholders.</h3>
+        <p>Write the show before the files arrive. GO skips them, Show Check lists them, and when the file comes it slots in with name, number and settings kept.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">17</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><path d="M40 30h40l8 10h72v52H40z" class="g-line"/><path d="M60 92 v14 h80 v-14" class="g-cyan"/><text x="100" y="72" text-anchor="middle" class="g-file">.zip</text><text x="100" y="22" text-anchor="middle" class="g-txt">v12 · v13 · v14</text></svg>
+        <h3>Versions &amp; show package.</h3>
+        <p>Save versions of the show and go back any time — even a restore can be undone. Pack show and media in one .zip that opens on any Mac.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">18</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><rect x="56" y="10" width="88" height="104" rx="6" class="g-line"/><path d="M66 30h68M66 44h68M66 58h68M66 72h50M66 86h60M66 100h40" class="g-dim"/><text x="100" y="24" text-anchor="middle" class="g-txt">CUE SHEET</text></svg>
+        <h3>Printed cue sheet.</h3>
+        <p>A PDF of every list: numbers, names, times, chains and notes — for the stage manager’s book.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">19</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><rect x="14" y="40" width="54" height="40" rx="10" class="g-lime"/><text x="41" y="65" text-anchor="middle" class="g-limetxt">END LOOP</text><rect x="73" y="40" width="54" height="40" rx="10" class="g-lime"/><text x="100" y="65" text-anchor="middle" class="g-limetxt">WAIT</text><rect x="132" y="40" width="54" height="40" rx="10" class="g-lime"/><text x="159" y="65" text-anchor="middle" class="g-limetxt">MEMO</text></svg>
+        <h3>More control cues.</h3>
+        <p>Start, resume, standby, fade all, stop all — plus End Loop, which lets a looping cue finish its pass and play out to the end, wait cues and memo cues.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">20</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><rect x="40" y="20" width="120" height="80" rx="12" fill="#000" stroke="rgba(255,255,255,.35)" stroke-width="2.5"/><text x="100" y="66" text-anchor="middle" class="g-key small" style="fill:#fff;font-size:19px;letter-spacing:.06em">BLACKOUT</text></svg>
+        <h3>Blackout.</h3>
+        <p>One button takes every picture off the screens and stays lit until a picture comes back. For the moment something must not be seen.</p>
+      </article>
+
+      <article class="card new-card">
+        <span class="num mono">21</span><em class="new">New</em>
+        <svg class="glyph" viewBox="0 0 200 120"><path d="M100 14 L150 34 V64 C150 90 128 104 100 112 C72 104 50 90 50 64 V34 Z" class="g-line"/><path d="M80 62l14 14 26-28" class="g-cyan"/></svg>
+        <h3>Show log.</h3>
+        <p>Every GO, stop and fade with the time, in a CSV per day in the show folder — for the debrief after rehearsal.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ═════════ ACT V · KEYBOARD ═════════ -->
+<!-- ═════════ ACT XII · KEYBOARD ═════════ -->
 <section class="keys-section" id="keys">
   <div class="wrap center">
-    <p class="eyebrow reveal">Act VII · Eyes on stage</p>
+    <p class="eyebrow reveal">Act XII · Eyes on stage</p>
     <h2 class="bodoni big split">Run it without looking.</h2>
     <p class="lead reveal" style="margin:0 auto">Every action is one key away. Try them — press them now.</p>
     <div class="keyboard reveal d2" id="keyboard">
@@ -694,14 +947,19 @@
     <p class="eyebrow reveal">FAQ</p>
     <h2 class="bodoni big split">Questions, answered.</h2>
     <div class="faq-list">
-      <details class="reveal"><summary>What is La Cue?</summary><p>La Cue is a free cue playback (show control) app for Mac. You drag in audio, video and image files, shape them on the waveform with trims, fades and markers, and run the show with one big GO button. It is made for theatre, live events, concerts, dance shows and schools.</p></details>
+      <details class="reveal"><summary>What is La Cue?</summary><p>La Cue is a free show control app for Mac. You drag in audio, video and image files, add titles and live sources, shape them on the waveform with trims, fades and markers, and run the show with one big GO button. It is made for theatre, live events, concerts, dance shows and schools.</p></details>
       <details class="reveal"><summary>Is La Cue really free?</summary><p>Yes. La Cue is completely free: no subscription, no account, no feature limits. It was created by Marco Lastella, a sound engineer who has worked backstage, as a thank-you to everyone behind the scenes.</p></details>
       <details class="reveal"><summary>Which Macs does La Cue run on?</summary><p>La Cue runs on Macs with Apple Silicon (M1 or later) and macOS 13 Ventura or later.</p></details>
-      <details class="reveal"><summary>Is La Cue an alternative to QLab?</summary><p>La Cue does the same core job — playing sound, video and image cues for a live show — with a focus on simplicity for the operator. It includes audio, video and image cues, fades and crossfades with curves, pre-wait, auto-continue and auto-follow, loops, control cues, a mixer, MIDI Learn and remote control, and it is free.</p></details>
+      <details class="reveal"><summary>Is La Cue an alternative to QLab?</summary><p>La Cue does the same core job — playing sound, video, image and title cues for a live show — with a focus on simplicity for the operator. It includes fades and crossfades with curves, pre-wait, auto-continue and auto-follow, loops, group cues with a multitrack timeline, control cues, a mixer, multichannel routing, video mapping with edge blending, HAP, NDI and Syphon, MTC/LTC timecode, OSC, MIDI Learn and a remote for phones and tablets. And it is free.</p></details>
       <details class="reveal"><summary>Can I control La Cue from an iPad or iPhone?</summary><p>Yes. La Cue Remote turns any iPad, iPhone, Android phone or laptop browser on the same network into a remote: scan the QR code shown on the Mac and the device is paired — no app to install and no password. Each device can be a Viewer, an Operator (GO, Pause, Fade, Stop, Stop All), Full (also edits cues) or Stage (a big backstage display of the playing and next cue).</p></details>
       <details class="reveal"><summary>Does La Cue work with Dante and audio interfaces?</summary><p>Yes. La Cue can play through any audio output on the Mac, including Dante Virtual Soundcard, USB and Thunderbolt interfaces, with multiple outputs and stereo or mono routing.</p></details>
       <details class="reveal"><summary>Can I use a MIDI controller with La Cue?</summary><p>Yes. With MIDI Learn you click a control in La Cue and press a key, pad or fader on your controller: GO, Pause, Fade, Stop, Stop All, standby next and previous, the mixer, single cues and their faders.</p></details>
       <details class="reveal"><summary>Can two Macs run the same show?</summary><p>Yes. A second Mac running La Cue finds the show on the network and connects in Full, View, List or Stage mode. Media is synced automatically, and Make Main hands the whole show over to another Mac.</p></details>
+      <details class="reveal"><summary>Can La Cue do video mapping and projection?</summary><p>Yes. Visual cues are laid on surfaces (canvases) and shown on any number of outputs — projectors or screens. Each output has corner pin, mesh warp, edge blending, masks, test patterns and brightness, all edited by dragging on a live preview. La Cue also compensates the picture delay of TVs and projectors so video stays in sync with the sound.</p></details>
+      <details class="reveal"><summary>Does La Cue support HAP, NDI and Syphon?</summary><p>Yes. Hap, Hap Alpha, Hap Q, Hap Q Alpha and Hap R are decoded on the GPU. NDI and Syphon sources (and cameras or capture cards) can be used as live cues, and any surface can be sent out as NDI or Syphon. NDI needs the free NDI runtime (NDI Tools) installed on the Mac.</p></details>
+      <details class="reveal"><summary>Can La Cue make titles?</summary><p>Yes. The built-in titler uses any font on your Mac with gradients, outlines, shadows, glow and plates, cinematic in and out animations (fades, slides, trailer look, typewriter) and motion while on screen (slow push, credits roll, crawl). A big editor lets you drag the title on the stage and set IN, HOLD and OUT on its own timeline.</p></details>
+      <details class="reveal"><summary>Can La Cue send or follow timecode?</summary><p>Yes. A cue can send MTC or LTC to lighting or video systems, and La Cue can follow incoming MTC or LTC to fire cues at a set time.</p></details>
+      <details class="reveal"><summary>Can I control La Cue with Bitfocus Companion, a Stream Deck or a lighting desk?</summary><p>Yes, over OSC. Commands such as /lacue/go, /lacue/stop, /lacue/fade, /lacue/cue/12A/go or /lacue/blackout control the show, and La Cue sends its state back so buttons can show it. MIDI Learn works too.</p></details>
       <details class="reveal"><summary>How do I install La Cue?</summary><p>Download the DMG from lacue.app, open it and drag La Cue into Applications. You can also paste one line in Terminal: curl -fsSL https://lacue.app/install.sh | bash. La Cue checks lacue.app for new builds and can update itself.</p></details>
       <details class="reveal"><summary>Does La Cue collect any data?</summary><p>No personal data. Once a day, on the start screen and never during a show, La Cue can send an anonymous count (build number and macOS version with a random install ID) so we know how many copies are in use. No names, files or show data are sent, and you can turn it off in La Cue › Share Anonymous Usage Count.</p></details>
       <details class="reveal"><summary>How do I contact the developer?</summary><p>Write to info@lacue.app or use the contact form on lacue.app for feedback, questions, bug reports and ideas.</p></details>

@@ -628,3 +628,25 @@
   updShow(0); updWave(0); updMixer(0);
   requestAnimationFrame(frame);
 })();
+
+/* Titler demo: cycles trailer → typewriter → credits roll (click a look to pick it) */
+(() => {
+  const scr = document.getElementById("ttScreen");
+  if (!scr) return;
+  const looks = [...document.querySelectorAll(".tt-looks span")];
+  const order = ["trailer", "type", "roll"];
+  let i = 0, timer = null, visible = false;
+  const show = (a) => {
+    scr.dataset.anim = "";
+    void scr.offsetWidth;               // restart the CSS animations
+    scr.dataset.anim = a;
+    const head = document.querySelector(".tt-head");
+    if (head) { head.style.animation = "none"; void head.offsetWidth; head.style.animation = ""; }
+    looks.forEach(l => l.classList.toggle("on", l.dataset.a === a));
+  };
+  const next = () => { i = (i + 1) % order.length; show(order[i]); };
+  const start = () => { if (!timer) timer = setInterval(next, 3400); };
+  const stop = () => { clearInterval(timer); timer = null; };
+  looks.forEach(l => l.addEventListener("click", () => { i = order.indexOf(l.dataset.a); show(l.dataset.a); stop(); if (visible) start(); }));
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; visible ? (show(order[i]), start()) : stop(); }, { threshold: .3 }).observe(scr);
+})();
