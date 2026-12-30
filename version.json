@@ -1,11 +1,11 @@
 {
-  "build": 95,
+  "build": 96,
   "version": "1.0",
-  "url": "https://lacue.app/download/LaCue-95.dmg",
-  "sha256": "ef8185398e22f6f6762e9e72ce6d5a4ddde634f03e9b0df3b948bc63ee360cac",
-  "size": 7071164,
-  "notes": "Build 95: fixes and improvements.",
+  "url": "https://lacue.app/download/LaCue-96.dmg",
+  "sha256": "bff3caaefa49014b34d411f9d819266f9e7adf288c74e91d044c05b597ce6566",
+  "size": 7072462,
+  "notes": "Build 96: fixes and improvements.",
   "minimumSystem": "13.0",
   "ping": "https://lacueapp.goatcounter.com/count?p=/app/build-{build}&t=macOS%20{macos}&rnd={day}",
-  "signature": "luLoyGfxt5VorDLVi+l5+QhvWk7x8WghraZlIBwn139RK0SnMz8NlXUxTW4/gFvSPTps10svBtVrMa/CLZX3Aw=="
+  "signature": "oPTawW1H1rT8O3Q3O2awmoMuWWlrpnls7ZcXauWdq6IjgP7mUe+uEpkEl39iQnj2UnoHU/bCFBe48/iLbi0cAQ=="
 }
